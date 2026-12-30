@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rift Remote Pick - Conector para PC</title>
+  <style>
+    :root {
+      --bg: #091428;
+      --card: #0A1428;
+      --gold: #C8AA6E;
+      --teal: #0AC8B9;
+      --text: #F0E6D2;
+      --muted: #A09B8C;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: radial-gradient(circle at top, #122444, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(10, 20, 40, 0.9);
+      border: 1px solid rgba(200, 170, 110, 0.35);
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    h1 { color: var(--gold); font-size: 2rem; text-align: center; letter-spacing: 1px; margin-bottom: 10px; }
+    .subtitle { text-align: center; color: var(--muted); margin-bottom: 28px; font-size: 1.05rem; }
+    .btn-download {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: linear-gradient(135deg, #0AC8B9, #0397AB);
+      color: #091428;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: transform 0.15s ease;
+    }
+    .btn-download:hover { transform: translateY(-2px); }
+    .btn-donate {
+      display: block;
+      width: 100%;
+      text-align: center;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-weight: 600;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-bottom: 30px;
+    }
+    h2 { color: var(--teal); font-size: 1.2rem; margin: 22px 0 10px; }
+    ol { padding-left: 20px; color: var(--text); line-height: 1.7; }
+    .note {
+      background: rgba(200, 170, 110, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 12px 14px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Rift Remote Pick</h1>
+    <p class="subtitle">Controla tu selección de campeones, runas, hechizos y skins desde tu celular.</p>
+
+    <a class="btn-download" href="https://github.com/TU_USUARIO/rift-remote-pick/releases/latest/download/RiftRemoteBridge.exe">
+      ⬇ Descargar RiftRemoteBridge.exe (Windows)
+    </a>
+
+    <a class="btn-donate" href="https://ko-fi.com/TU_KOFI" target="_blank" rel="noopener">
+      ☕ Apoyar el proyecto (Donación voluntaria)
+    </a>
+
+    <h2>Cómo empezar en 3 pasos</h2>
+    <ol>
+      <li>Descarga y ejecuta <strong>RiftRemoteBridge.exe</strong> en tu PC Windows (aparecerá un icono junto al reloj).</li>
+      <li>Abre el cliente de <strong>League of Legends</strong>.</li>
+      <li>Conecta tu celular a la <strong>misma red Wi-Fi</strong> y abre la app <strong>Rift Remote Pick</strong>.</li>
+    </ol>
+
+    <div class="note">
+      <strong>Nota de Windows:</strong> La primera vez que lo abras, el Firewall de Windows puede pedirte permiso para comunicarse en red local. Marca <em>Redes privadas</em> y haz clic en <em>Permitir acceso</em>.
+    </div>
+
+    <h2 id="privacidad">Política de Privacidad</h2>
+    <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.6;">
+      Rift Remote Pick no recopila, almacena ni vende datos personales. Toda la comunicación ocurre únicamente dentro de la red local (Wi-Fi) entre tu dispositivo móvil y tu computador personal. No se utilizan servidores externos de rastreo ni cuentas de usuario.
+    </p>
+
+    <footer>
+      Rift Remote Pick isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+    </footer>
+  </div>
+</body>
+</html>
